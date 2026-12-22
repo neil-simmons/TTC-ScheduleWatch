@@ -12,10 +12,6 @@ pinned: false
 
 # TTC-ScheduleWatch
 
-All results are estimates. This tool can help identify where, when and the nature of schedule deviation and delay present in streetcar routes, suggesting optimized schedules.
-
-Made by Neil Simmons: https://neil.simmons.ca or linkedin.com/in/n-simmons
-
 ## Running Locally
 
 The live app is available at **https://huggingface.co/spaces/neil-simmons/TTC-ScheduleWatch** and requires no setup.
