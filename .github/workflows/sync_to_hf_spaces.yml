@@ -24,6 +24,7 @@ jobs:
           # 2. Create a "Shallow" commit
           # This creates a new branch with NO history, containing only your current files
           git checkout --orphan temp-branch
+          rm -f "Technical Report.pdf"  # Hugging Face refuses binary files in git; the PDF stays on GitHub
           git add -A
           git commit -m "Deploying clean version to HF Spaces"
 
